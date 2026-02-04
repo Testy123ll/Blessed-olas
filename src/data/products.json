@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "category": "Solar Panels",
+    "name": "Jinko 550W Tiger Pro",
+    "price": 120000,
+    "specs": "550W",
+    "stock_level": 50,
+    "image": "/panel.png",
+    "type": "Monocrystalline"
+  },
+  {
+    "id": 2,
+    "category": "Solar Panels",
+    "name": "Canadian Solar 600W",
+    "price": 145000,
+    "specs": "600W",
+    "stock_level": 30,
+    "image": "/panel2.png",
+    "type": "Bifacial"
+  },
+  {
+    "id": 3,
+    "category": "Inverters",
+    "name": "Growatt 5kVA Hybrid",
+    "price": 850000,
+    "specs": "5kVA 48V",
+    "stock_level": 10,
+    "image": "/inverter.png",
+    "type": "48V System"
+  },
+  {
+    "id": 4,
+    "category": "Inverters",
+    "name": "Felicity 10kVA",
+    "price": 1200000,
+    "specs": "10kVA 96V",
+    "stock_level": 5,
+    "image": "/inverter2.png",
+    "type": "96V System"
+  },
+  {
+    "id": 5,
+    "category": "Batteries",
+    "name": "Tubular 220Ah",
+    "price": 210000,
+    "specs": "12V 220Ah",
+    "stock_level": 100,
+    "image": "/battery.png",
+    "type": "Deep Cycle"
+  },
+  {
+    "id": 6,
+    "category": "Batteries",
+    "name": "Felicity Lithium 10kWh",
+    "price": 2500000,
+    "specs": "48V 10kWh",
+    "stock_level": 8,
+    "image": "/lithium.png",
+    "type": "LiFePO4"
+  }
+]
